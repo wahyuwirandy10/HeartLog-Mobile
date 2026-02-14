@@ -1,0 +1,46 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    android:paddingTop="40dp"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <TextView
+        android:id="@+id/labelTekanan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grafik Tekanan Darah"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"/>
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/chartTekanan"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_below="@id/labelTekanan"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/labelGula"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grafik Gula Darah"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_below="@id/chartTekanan"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"/>
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/chartGula"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_below="@id/labelGula"
+        android:layout_marginTop="8dp" />
+
+</RelativeLayout>

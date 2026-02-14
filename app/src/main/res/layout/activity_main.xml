@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F0F4F8"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🩺 MyHealthLog"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#004d66"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="Catatan Harian Tekanan Dan Gula Darah"
+            android:textSize="16sp"
+            android:textColor="#666"
+            android:layout_marginBottom="32dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Tombol 1 -->
+        <Button
+            android:id="@+id/btnTekanan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🩸 Catat Tekanan Darah"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#E53935"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:letterSpacing="0.05" />
+
+        <!-- Tombol 2 -->
+        <Button
+            android:id="@+id/btnGula"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍬 Catat Gula Darah"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#03A9F4"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:letterSpacing="0.05" />
+
+        <!-- Tombol 3 -->
+        <Button
+            android:id="@+id/btnRiwayat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 Lihat Riwayat"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#FFC107"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:letterSpacing="0.05" />
+
+        <Button
+            android:id="@+id/btnGrafik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Grafik"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#E53935"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:letterSpacing="0.05" />
+    </LinearLayout>
+</ScrollView>
